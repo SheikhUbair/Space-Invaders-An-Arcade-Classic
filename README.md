@@ -96,13 +96,13 @@ It also provided pratical experience in debugging interconnected systems, managi
 
 ### Main Menu 
 
-![Main Menu](Assests/Main Menu.png)
+![Main Menu](Assests/Main%20Menu.png)
 
 ----------------------------------------------------------------------------------------------------
 
 ### Info Screen
 
-![InfoScreen](Assests/Info Screen.png)
+![InfoScreen](Assests/Info%20Screen.png)
 
 ----------------------------------------------------------------------------------------------------
 
@@ -114,13 +114,13 @@ It also provided pratical experience in debugging interconnected systems, managi
 
 ### Pause Menu
 
-![Pause Menu](Assests/Pause Menu.png)
+![Pause Menu](Assests/Pause%20Menu.png)
 
 ----------------------------------------------------------------------------------------------------
 
 ### Game Over
 
-![Game Over](Assests/Game Over.png)
+![Game Over](Assests/Game%20Over.png)
 
 ----------------------------------------------------------------------------------------------------
 
